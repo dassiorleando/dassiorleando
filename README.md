@@ -44,11 +44,11 @@ Here are some ideas to get you started:
 ## <a href="https://www.youtube.com/@dassiorleando"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" title="Orleando Dassi's YouTube Channel" alt="Orleando Dassi's YouTube Channel" width="30"/> </a>   Latest Videos
  
 <!-- YOUTUBE-VIDEOS-LIST:START -->
+- [Éconofitness : mes données personnelles compromises ?](https://www.youtube.com/shorts/Z52UqgPM76s)
 - [Pourquoi l&#39;IA fait peur &lpar;et pourquoi c&#39;est une erreur&rpar;?](https://www.youtube.com/watch?v=gDi2E7N2O38)
 - [ia autonomie le probleme](https://www.youtube.com/watch?v=QghnMpyELMU)
 - [Pourquoi la souveraineté numérique est souvent un mythe!](https://www.youtube.com/watch?v=mnL5JCUwmPs)
 - [Ce que personne ne voit derrière un travail bien fait](https://www.youtube.com/shorts/_J9mqC0UFzY)
-- [Neurodiversité : l’inclusion se voit aussi au recrutement](https://www.youtube.com/shorts/Y9aF2Zj9SWo)
 <!-- YOUTUBE-VIDEOS-LIST:END -->
  
 </td><td valign="top" width="50%">
