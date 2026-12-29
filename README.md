@@ -44,11 +44,11 @@ Here are some ideas to get you started:
 ## <a href="https://www.youtube.com/@dassiorleando"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" title="Orleando Dassi's YouTube Channel" alt="Orleando Dassi's YouTube Channel" width="30"/> </a>   Latest Videos
  
 <!-- YOUTUBE-VIDEOS-LIST:START -->
+- [Claude a changé. Comment savoir si tu gagnes vraiment du temps ?](https://www.youtube.com/watch?v=2VYilr-WCGI)
 - [Réponse suite à l’attaque cyber criminelle chez Éconofitness](https://www.youtube.com/shorts/lDYkzqUCk7I)
 - [ChatGPT et Claude Code vont-ils remplacer n8n et Zapier ?](https://www.youtube.com/watch?v=J4_4If1NvJ4)
 - [IA vs Automatisation classique : Le vrai match &lpar;Part 1&rpar;](https://www.youtube.com/watch?v=kiZoKc0C6iY)
 - [Éconofitness : mes données personnelles compromises ?](https://www.youtube.com/shorts/Z52UqgPM76s)
-- [Pourquoi l&#39;IA fait peur &lpar;et pourquoi c&#39;est une erreur&rpar;?](https://www.youtube.com/watch?v=gDi2E7N2O38)
 <!-- YOUTUBE-VIDEOS-LIST:END -->
  
 </td><td valign="top" width="50%">
