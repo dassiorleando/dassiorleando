@@ -44,11 +44,11 @@ Here are some ideas to get you started:
 ## <a href="https://www.youtube.com/@dassiorleando"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" title="Orleando Dassi's YouTube Channel" alt="Orleando Dassi's YouTube Channel" width="30"/> </a>   Latest Videos
  
 <!-- YOUTUBE-VIDEOS-LIST:START -->
+- [400 fois merci ❤️ Ce message vous appartient aussi](https://www.youtube.com/shorts/68Io-8QU4w4)
 - [Accepterais-tu de faire une publicité sur ton plus gros échec professionnel ?](https://www.youtube.com/shorts/QLDcL1yTYxk)
 - [Ne lance pas de nouveau projet sans faire ceci !](https://www.youtube.com/shorts/_L8j8jj1AFo)
 - [Les hackers utilisent l’IA pour nous attaquer. Et les entreprises ?](https://www.youtube.com/watch?v=ZUPkw96MTN0)
 - [Pourquoi j’utilise de moins en moins n8n depuis ChatGPT et Claude Code](https://www.youtube.com/shorts/KR0LBpiMMHw)
-- [Claude a changé. Comment savoir si tu gagnes vraiment du temps ?](https://www.youtube.com/watch?v=2VYilr-WCGI)
 <!-- YOUTUBE-VIDEOS-LIST:END -->
  
 </td><td valign="top" width="50%">
